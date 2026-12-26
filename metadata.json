@@ -1,0 +1,6 @@
+{
+  "name": "ផ្លូវខ្មែរ — ផ្លាកល្បឿន និងទីតាំងផ្ទាល់",
+  "description": "កម្មវិធីពិនិត្យទីតាំងផ្ទាល់ ផ្លាកកំណត់ល្បឿន និងផ្លាកសញ្ញាចរាចរណ៍សម្រាប់អ្នកបើកបរឡាន តាក់ស៊ី និងម៉ូតូ។",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
